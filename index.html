@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>activity</title>
+
+    <style>
+
+        body {
+
+            margin: 0;
+
+            display: flex;
+
+            justify-content: center; 
+
+            align-items: center;     
+
+            min-height: 100vh;       
+
+            background-color: #121212; 
+
+            font-family: sans-serif;
+
+            color: white;
+
+        }
+
+
+
+        .main {
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: center;
+
+            text-align: center;
+
+            gap: 20px; 
+
+        }
+
+
+
+        ul {
+
+            list-style: none;
+
+            padding: 0;
+
+        }
+
+
+
+        .neon-btn {
+
+            position: relative;
+
+            padding: 14px 34px;
+
+            background: transparent;
+
+            border: 2px solid #00f7ff;
+
+            border-radius: 40px;
+
+            color: #00f7ff;
+
+            font-size: 16px;
+
+            font-weight: 600;
+
+            cursor: pointer;
+
+            letter-spacing: 1px;
+
+            transition: 0.3s ease;
+
+            overflow: hidden;
+
+        }
+
+
+
+        .neon-btn::before {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background: #00f7ff;
+
+            opacity: 0.15;
+
+            filter: blur(18px);
+
+            z-index: -1;
+
+            transition: 0.3s ease;
+
+        }
+
+
+
+        .neon-btn:hover {
+
+            color: #000;
+
+            background: #00f7ff;
+
+            box-shadow:
+
+                0 0 10px #00f7ff,
+
+                0 0 25px #00f7ff,
+
+                0 0 40px #00f7ff;
+
+        }
+
+
+
+        .neon-btn:hover::before {
+
+            opacity: 0.6;
+
+        }
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+    <div class="main">
+
+        <a href="https://www.youtube.com/watch?v=U0TXIXTzJEY" title="YouTube video player"></a>
+
+
+
+        <h1 id="header1">Rolin</h1>
+
+        <p>Alone can't reach it in destination</p>
+
+
+
+        <button class="neon-btn">
+
+            <span>Click Me</span>
+
+        </button>
+
+
+
+        <ul>
+
+            <li> 1. Motivation </li>
+
+            <li> 2. Masculine </li>
+
+            <li> 3. Discipline </li>
+
+        </ul>
+
+
+
+        <iframe width="560" height="315" 
+
+                src="https://www.youtube.com/embed/U0TXIXTzJEY" 
+
+                title="YouTube video player" 
+
+                frameborder="0" 
+
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+
+                referrerpolicy="strict-origin-when-cross-origin" 
+
+                allowfullscreen>
+
+        </iframe>
+
+    </div>
+
+    <script src="./main.js"></script>
+
+</body>
+
+</html> <meta name="referrer" content="strict-origin-when-cross-origin" />

@@ -1,0 +1,65 @@
+<style> 
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.main{
+display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: colums;
+}
+
+.main img{
+margin: 0;
+height: 100px;
+display: flex;
+justify-content: center;
+align-items: center;
+background: #111;
+box-shadow:
+   0 0 30px
+   rgb(131, 129, 129);
+}
+
+.main h1{
+    font-size: 50px;
+    color: rgb(107, 103, 103)nyellow;
+    font-family: 'Arial, sans-serif';
+
+}
+
+.animated-btn{
+  padding:14px 32px;
+  border:none;
+  border-radius:40px;
+  background:linear-gradient(135deg,#6a5af9,#22c1c3);
+  color:white;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  animation: float 2s ease-in-out infinite;
+  transition: 0.3s ease;
+}
+
+.animated-btn:hover{
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(34,193,195,0.7);
+}
+
+@keyframes float{
+  0%{ transform: translateY(0); }
+  50%{ transform: translateY(-8px); }
+  100%{ transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<button class="animated-btn">Animated Button</button>
+
+</body>
+</html>
